@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Build output
+dist/
+client/dist/
+
+# Local history and editor files
+.history/
+.vscode/
+.DS_Store
