@@ -6,7 +6,7 @@ function Home() {
             <div className="hero">
                 <p className="welcome">SOFTWARE ENGINEERING TECHNOLOGY</p>
                 <h1>Hi, I'm Emy.</h1>
-                <h2>I am a Software Engineerer and welcome to my portfolio.</h2>
+                <h2>"I enjoy exploring new technologies, solving problems, and building user focused applications. I'm continuously developing my skills in software engineering through projects and my learning experiences."</h2>
                 <p>
                     I'm a Software Engineering Technology student passionate about technology, problem solving, and building fun applications.
                 </p>
