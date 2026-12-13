@@ -14,3 +14,7 @@ client/dist/
 .history/
 .vscode/
 .DS_Store
+
+dist/
+cypress.env.json
+/client/cypress/videos/
