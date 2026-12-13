@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { useAuth } from "../context/useAuth";
 
-const API_URL = "http://https://emy-portfolio-xeok.onrender.com/api/qualifications";
+const API_URL = "https://emy-portfolio-xeok.onrender.com/api/qualifications";
 const emptyForm = {
     title: "",
     firstname: "",
