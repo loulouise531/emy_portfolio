@@ -16,7 +16,7 @@ function AdminProjects() {
         completion: "",
         description: ""
     });
-    const API_URL = "http://localhost:3000/api/projects";
+    const API_URL = "http://https://emy-portfolio-xeok.onrender.com/api/projects";
     const fetchProjects = async () => {
         try {
             const response = await fetch(API_URL);

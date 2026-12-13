@@ -25,7 +25,7 @@ function Contact() {
         setSuccess("");
         setLoading(true);
         try {
-            const response = await fetch("http://localhost:3000/api/contacts", {
+            const response = await fetch("http://https://emy-portfolio-xeok.onrender.com/api/contacts", {
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json"

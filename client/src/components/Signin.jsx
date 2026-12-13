@@ -23,7 +23,7 @@ const Signin = () => {
         setError("");
         setLoading(true);
         try {
-            const response = await fetch("http://localhost:3000/auth/signin", {
+            const response = await fetch("http://https://emy-portfolio-xeok.onrender.com/auth/signin", {
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json"
