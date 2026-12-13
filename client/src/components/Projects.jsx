@@ -17,7 +17,7 @@ function Projects() {
         const fetchProjects = async () => {
             try {
                 const response = await fetch(
-                    "http://https://emy-portfolio-xeok.onrender.com/api/projects"
+                    "https://emy-portfolio-xeok.onrender.com/api/projects"
                 );
                 if (!response.ok) {
                     throw new Error("Unable to load projects.");

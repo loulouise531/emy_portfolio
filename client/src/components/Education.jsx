@@ -6,7 +6,7 @@ function Education() {
         const fetchQualifications = async () => {
             try {
                 const response = await fetch(
-                    "http://https://emy-portfolio-xeok.onrender.com/api/qualifications"
+                    "https://emy-portfolio-xeok.onrender.com/api/qualifications"
                 );
                 const data = await response.json();
                 if (!response.ok) {
